@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "LPU WiFi Auto Login",
+  "version": "1.0.0",
+  "description": "Automate LPU WiFi login with credential management.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "*://internet.lpu.in/*",
+    "*://10.10.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LPU Auto Login"
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://internet.lpu.in/*", "*://10.10.0.1/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
