@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "LPU WiFi Auto Login",
+  "name": "WiFi Auto Login",
   "version": "1.0.0",
-  "description": "Automate LPU WiFi login with credential management.",
+  "description": "Automatically log in to captive WiFi portals with saved credentials.",
   "permissions": [
     "storage",
     "scripting",
@@ -17,7 +17,7 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "LPU Auto Login"
+    "default_title": "WiFi Auto Login"
   },
   "options_ui": {
     "page": "popup.html",
